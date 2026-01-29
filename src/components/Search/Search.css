@@ -1,0 +1,12 @@
+.container {
+  padding: 20px;
+}
+h1 {
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}

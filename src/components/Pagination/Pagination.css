@@ -1,0 +1,18 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px;
+}
+.pagination button {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  background-color: #38bdf8;
+  color: black;
+  cursor: pointer;
+}
+.pagination button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
